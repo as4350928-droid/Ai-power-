@@ -1,0 +1,7 @@
+{
+  "name": "RD Office Royale",
+  "description": "A high-stakes tactical image editing suite powered by Gemini 2.5 Flash Image, featuring a battle-royale inspired interface.",
+  "requestFramePermissions": [
+    "camera"
+  ]
+}
